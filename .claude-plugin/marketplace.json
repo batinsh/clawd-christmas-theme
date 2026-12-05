@@ -1,0 +1,5 @@
+{
+  "name": "clawd-christmas-theme",
+  "owner": { "name": "batinsh" },
+  "plugins": [{ "name": "noel-clawd", "source": "./" }]
+}
